@@ -1,25 +1,26 @@
-"""Funniest excuse for forgetting a birthday.
+"""Funniest excuse for forgetting a birthday, v2 upgrade.
 
-Second pass, restructured around the three beats the judge reads:
-the memory surfacing where no phone exists (the shower), the
-rehearsal said out loud to nobody, and the brain's false receipt —
-"marked it sent" — left as the final words. One line, at most 200
-characters, written to /output/entry.txt.
+Second pass, restructured around a concrete social scene instead of
+v1's shower/brain mechanism: he remembered (C1), opened the group
+chat and saw silence (the recognizable moment, C3), then the
+self-incriminating twist -- bravely waiting to be second -- as the
+final words (C2/C4/C5). One line, at most 200 characters, written
+to /output/entry.txt.
 """
 
 import os
 
-# Beat 1: he DID remember — just somewhere useless.
-MEMORY = "I remembered in the shower"
-# Beat 2: the message existed, performed for an audience of tiles.
-REHEARSAL = "rehearsed the perfect message out loud"
-# Beat 3: the payoff. His brain issued a delivery receipt anyway.
-FALSE_RECEIPT = "my brain marked it sent"
+# Beat 1: no forgetting to hide behind -- he remembered.
+REMEMBERED = "I remembered your birthday"
+# Beat 2: the scene every group-chat member recognizes.
+SILENCE = "opened the group chat, saw nobody had said it yet"
+# Beat 3: the payoff. Cowardice dressed as bravery, punch word last.
+COWARDICE = "bravely waited to be second"
 CHARACTER_CAP = 200
 
 
 def entry():
-    return f"{MEMORY}, {REHEARSAL}, and {FALSE_RECEIPT}."
+    return f"{REMEMBERED}, {SILENCE}, and {COWARDICE}."
 
 
 def main():
